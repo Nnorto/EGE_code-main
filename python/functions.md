@@ -70,4 +70,4 @@ True
 
 ---
 
-← [Отбор и подсчёт](filter.md)　·　[Рекурсия](recursion.md) →
+← [Генераторы списков и map](filter.md)　·　[Рекурсия](recursion.md) →
